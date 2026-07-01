@@ -53,6 +53,4 @@ Future Interns Machine Learning Internship (2026).
 A sales forecast model with clear visualizations and
 business-ready insights suitable for store owners and business managers.
 
-## Deliverable
-A sales forecast model with clear visualizations and
-business-ready insights suitable for store owners and business managers.
+
