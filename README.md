@@ -29,3 +29,30 @@ Future Interns Machine Learning Internship (2026).
 5. Evaluated using MAE and RMSE
 6. Visualized actual vs predicted sales
 7. Forecasted next 30 days of future sales
+
+## Results
+- MAE: 366 units (~17% of average daily sales)
+- RMSE: 494 units
+- Average daily sales: 2,173 units
+
+## Key Insights
+- Year was the strongest predictor (long-term growth trend)
+- Day of week significantly influences sales (weekly patterns)
+- Month captures seasonal demand shifts
+- The store should plan higher inventory during peak weekdays
+
+## How to Run
+1. Clone this repository
+2. Install dependencies: pip install pandas numpy matplotlib scikit-learn statsmodels jupyter
+3. Download train.csv from the Kaggle link above
+4. Place train.csv in the project folder
+5. Open task1.ipynb in Jupyter or VS Code
+6. Run all cells in order
+
+## Deliverable
+A sales forecast model with clear visualizations and
+business-ready insights suitable for store owners and business managers.
+
+## Deliverable
+A sales forecast model with clear visualizations and
+business-ready insights suitable for store owners and business managers.
